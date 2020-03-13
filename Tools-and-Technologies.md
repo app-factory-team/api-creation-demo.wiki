@@ -1,12 +1,15 @@
 ## Technologies ##
 
 Node.js
+
 Express
 
 ## Tools ##
 
 NPM
+
 VS Code?
+
 Git?
 
 ## Next ##
