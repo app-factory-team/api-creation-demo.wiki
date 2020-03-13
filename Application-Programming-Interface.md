@@ -1,12 +1,39 @@
+## Our application ##
+
+> Show the thing!
+> We are aiming to create an API that supports this application we built earlier.
+> We are using an API here to provide data to the front end web application.
+
 ## So, what is an API? ##
 
-What is an API?
-What can we do with it?
+API is an acronym for [**Application Programming Interface**](https://en.wikipedia.org/wiki/Application_programming_interface).
+
+It is an _interface_ - it allows applications to communicate with each other.
+
+**Clients** send _requests_ to the API **server** which returns a _response_ after interpreting the request and performing any necessary actions.
+
+They act as a layer of security - applications do not need to fully expose themselves to each other; they can communicate using these requests and responses.
+
+## What do the App Factory Team do with them? ##
+
+In terms of what the [App Factory Team](https://github.com/app-factory-team) commonly do, we are talking about [**Web APIs**](https://en.wikipedia.org/wiki/Web_API) that use the [Hypertext Transfer Protocol (HTTP)](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
+
+We have so far used APIs for two main use cases:
+
+* To underpin front end services we produce such as web applications - the client is our own web application that runs in a user's browser
+* To expose data to other back end applications - the client is another application that runs on another server
+
+The API we are building today is the first use case - we have a web application front end that we need to provide data to.
 
 ## Testing the API using Postman ##
 
-What is Postman? Postman is a HTTP client and API testing tool
-Show the thing - we can interact with the database using the API as an interface
+The API we have built here runs a **HTTP server**, expects to receive HTTP _requests_ and will send HTTP _responses_.
+
+[Postman](https://www.postman.com/) is a **HTTP client** and a popular and common API testing tool - it can send HTTP _requests_ and show us the HTTP _responses_ received
+
+> Show the thing!
+> We can use Postman to send HTTP requests to our API.
+> We can interact with a database using an API as an interface. 
 
 ## Next ##
 
