@@ -10,4 +10,4 @@ Show the thing - we can interact with the database using the API as an interface
 
 ## Next ##
 
-[Let's look at the tools we're going to use to build this](https://github.com/app-factory-team/api-creation-demo/wiki/Tools-and-Technologies)
+[Let's look at the tools we're going to use to build this](./Tools-and-Technologies)
