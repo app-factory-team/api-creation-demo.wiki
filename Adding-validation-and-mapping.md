@@ -1,6 +1,7 @@
 ## Adding validation ##
 
 Validate parameters are present
+
 Validate formats
 
 ## Adding mapping ##
