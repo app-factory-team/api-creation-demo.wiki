@@ -6,4 +6,4 @@ We showed this stuff
 
 We can conclude with this
 
-[Back to Home](https://github.com/app-factory-team/api-creation-demo/wiki)
+[Back to Home](./)
