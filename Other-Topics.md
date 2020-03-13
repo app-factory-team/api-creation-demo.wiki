@@ -16,4 +16,4 @@ Style of paths - using parameters and query string parameters
 
 ## Next ##
 
-[Let's summarise and conclude the presentation]()
+[Let's summarise and conclude the presentation](./Summary-and-Conclusion)
