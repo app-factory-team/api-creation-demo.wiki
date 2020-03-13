@@ -8,4 +8,8 @@
 
 ## Next ##
 
+APIs are used for a wide variety of purposes, but the main purpose is allowing interaction with data.
+
+Before we look into APIs, we should become familiar with the data that we want to expose.
+
 [Let's look at the underlying database](./Database)
