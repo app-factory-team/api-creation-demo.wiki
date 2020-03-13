@@ -32,12 +32,32 @@ We also need some way to version our code, especially as there are multiple deve
 
 To make our lives easier (though of slightly lesser importance), it would also be good if we had some easy way to catch mistakes in invalid syntax early, easily format code so that we maintain consistency between developers such that we don't have changes in format confuse our other changes and an easy way to navigate the files in the application while we are developing. We need a _code editor_ for this.
 
-**Package Manager:** Node Package Manager (NPM)
+**Package Manager:** [NPM (originally Node Package Manager)](https://www.npmjs.com/)
 
-**Version Control:** Git and GitHub (and GitHub Desktop)
+We will use `npm` to manage the packages, such as Express mentioned above, that our application requires as _dependencies_. Using this, we can pull packages from the `npm` registry and use them as _modules_ in our application.
 
-**Code Editor:** Visual Studio Code (VS Code)
+`npm` also provides us with a few other functions such as being able to define `scripts` that let us run commonly repeated functions, and add additional configuration for the development environment of our application.
+
+**Version Control:** [Git](https://git-scm.com/) and [GitHub](https://github.com/) (and [GitHub Desktop](https://desktop.github.com/))
+
+We use the Git version control system in the team, so will use that.
+
+We will use GitHub to store the code remotely. This is available publicly, so is ideal for this type of thing!
+
+[I](https://github.com/BenBarrett89) personally use a Git client (though other team members may not), mostly for staging files and authoring commits as it provides a more visual interface than the terminal console. I currently use GitHub Desktop for this.
+
+Discussing version control is out of scope for this presentation though.
+ 
+**Code Editor:** [Visual Studio Code](https://code.visualstudio.com/)
+
+A [source code editor](https://en.wikipedia.org/wiki/Source-code_editor) is useful to have for JavaScript development - it provides syntax highlighting, can do static analysis of the code for syntax errors and formatting and allows us to navigate the files easily, have multiple files open etc.
+
+We do not use [Integrated Development Environments (IDEs)](https://en.wikipedia.org/wiki/Integrated_development_environment) due to the nature of JavaScript - it is an [interpreted language](https://en.wikipedia.org/wiki/Interpreted_language), whereas it is typically [compiled languages](https://en.wikipedia.org/wiki/Compiled_language) that benefit from the use of IDEs, though the concepts of what make up an IDE are not well defined.
+
+[I](https://github.com/BenBarrett89) personally use Visual Studio Code, though other team members may not.
 
 ## Next ##
+
+Now we have our technologies selected and our tooling ready, we can start to build the API!
 
 [Let's get started building the API](./Starting-to-build-the-application)
