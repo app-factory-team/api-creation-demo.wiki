@@ -2,11 +2,17 @@
 
 API is an acronym for [**Application Programming Interface**](https://en.wikipedia.org/wiki/Application_programming_interface).
 
-It is an _interface_ - it allows applications to communicate with each other.
+APIs act as **interfaces** - they allows applications to communicate with each other.
 
 **Clients** send _requests_ to the API **server** which returns a _response_ after interpreting the request and performing any necessary actions.
 
-They act as a layer of security - applications do not need to fully expose themselves to each other; they can communicate using these requests and responses.
+APIs act as a layer of **security** - applications do not need to fully expose themselves to each other; they can communicate using these requests and responses.
+
+This means we don't need to expose our database with our data in it directly over the internet!
+
+APIs act as a layer of **abstraction** - clients can treat the underlying system in an abstract way without needing to know any of the implementation details.
+
+Going back to our example - even if we were okay with exposing our database over the internet, the client would need to be able to use the technology our database uses and understand our implementation of it.
 
 ## What do the App Factory Team do with them? ##
 
