@@ -10,4 +10,4 @@ Our API can be used by multiple different applications
 
 ## Next ##
 
-[Let's briefly touch on a few other topics pertaining to APIs](/Other-Topics)
+[Let's briefly touch on a few other topics pertaining to APIs](https://github.com/app-factory-team/api-creation-demo/wiki/Other-Topics)
