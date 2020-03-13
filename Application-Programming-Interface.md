@@ -1,6 +1,6 @@
 ## Our application ##
 
-> Show the thing!
+> **Show the thing!**
 >
 > - We are aiming to create an API that supports this application we built earlier.
 >
@@ -33,7 +33,7 @@ The API we have built here runs a **HTTP server**, expects to receive HTTP _requ
 
 [Postman](https://www.postman.com/) is a **HTTP client** and a popular and common API testing tool - it can send HTTP _requests_ and show us the HTTP _responses_ received
 
-> Show the thing!
+> **Show the thing!**
 >
 > - We can use Postman to send HTTP requests to our API.
 >
