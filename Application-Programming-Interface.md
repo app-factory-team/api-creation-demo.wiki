@@ -41,4 +41,8 @@ The API we have built here runs a **HTTP server**, expects to receive HTTP _requ
 
 ## Next ##
 
-[Let's look at the tools we're going to use to build this](./Tools-and-Technologies)
+Now we've seen a bit about what APIs are - how do we start building them?
+
+Before we start building, we need to know how the API is going to run (technologies) and how we are going to build it (tools).
+
+[Let's look at the technologies and tools we're going to use to build this](./Tools-and-Technologies)
