@@ -4,4 +4,4 @@ This repository should serve as a codebase for the presentation on API Creation 
 
 ## Presentation ##
 
-The corresponding presentation is available [starting here](https://github.com/app-factory-team/api-creation-demo/wiki/Here's-one-we-made-earlier) in wiki form.
+The corresponding presentation is available [starting here](./Here's-one-we-made-earlier) in wiki form.
