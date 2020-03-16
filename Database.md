@@ -1,6 +1,6 @@
 ## Structure ##
 
-This is what the database looks like
+![I have the data](https://media.giphy.com/media/l4RKhOL0xiBdbgglFi/giphy.gif)
 
 > **Show the thing!**
 >
