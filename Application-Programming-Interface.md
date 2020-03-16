@@ -12,7 +12,7 @@ This means we don't need to expose our database with our data in it directly ove
 
 APIs act as a layer of **abstraction** - clients can treat the underlying system in an abstract way without needing to know any of the implementation details.
 
-Going back to our example - even if we were okay with exposing our database over the internet, the client would need to be able to use the technology our database uses and understand our implementation of it (e.g. schemas and tables etc).
+Going back to our example - even if we were okay with exposing our database over the internet, the client would need to be able to use the technology our database uses (e.g. database engine and dialect etc) and understand our implementation of it (e.g. schemas and tables etc).
 
 ## What do the App Factory Team do with them? ##
 
