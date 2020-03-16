@@ -1,5 +1,7 @@
 ## Summary ##
 
+![In summary](https://media.giphy.com/media/dsKnRuALlWsZG/giphy.gif)
+
 We showed this stuff
 
 ## Conclusion ##
