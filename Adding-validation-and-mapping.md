@@ -1,6 +1,6 @@
 ## Adding validation ##
 
-![Not in a position to make requests](https://media.giphy.com/media/wKc00qp7XTCVhXFJev/giphy.gif)
+![Get in the robot](https://media.giphy.com/media/5iFuej1Ba4eBO/giphy.gif)
 
 Validate parameters are present
 
