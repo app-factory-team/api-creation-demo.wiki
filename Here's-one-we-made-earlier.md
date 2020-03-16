@@ -1,5 +1,7 @@
 ## Our application ##
 
+![My cool website](https://media.giphy.com/media/ihqsreBMsumPylnZFx/giphy.gif)
+
 > **Show the thing!**
 >
 > - We are aiming to create an API that supports this application we built earlier.
