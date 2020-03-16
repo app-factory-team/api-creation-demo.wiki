@@ -4,9 +4,9 @@ Query string parameters
 
 Parrot back
 
-![Parrot back](https://media.giphy.com/media/Lp4LTraj2QNeV1b6BL/giphy.gif)
-
 ## Retrieving from the database ##
+
+![Get me that data](https://media.giphy.com/media/2uw3NHbvvOQZRsEiSS/giphy.gif)
 
 Connect the the database
 
