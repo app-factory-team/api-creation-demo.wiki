@@ -1,12 +1,12 @@
 ## Structure ##
 
-![I have the data](https://media.giphy.com/media/l4RKhOL0xiBdbgglFi/giphy.gif)
-
 > **Show the thing!**
 >
 > - We have this data in our database that we'd like to expose.
 
 ## Next ##
+
+![I have the data](https://media.giphy.com/media/l4RKhOL0xiBdbgglFi/giphy.gif)
 
 Okay, so we have this data in the database but we want to make it available for other applications to use.
 
