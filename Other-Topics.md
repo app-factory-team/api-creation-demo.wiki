@@ -1,3 +1,5 @@
+![Couldn't be more vague](https://media.giphy.com/media/qseJGKazyw8M0/giphy.gif)
+
 ## API Specifications ##
 
 We write specifications that serve as contracts, documentation and examples
