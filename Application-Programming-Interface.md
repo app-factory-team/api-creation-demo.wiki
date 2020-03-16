@@ -27,7 +27,7 @@ The API we are building today is the first use case - we have a web application 
 
 ## Testing the API using Postman ##
 
-The API we have built here runs a **HTTP server**, expects to receive HTTP _requests_ and will send HTTP _responses_.
+The API we have built here runs a **HTTP server**. It expects to receive HTTP _requests_ and will send HTTP _responses_.
 
 [Postman](https://www.postman.com/) is a **HTTP client** and a popular and common API testing tool - it can send HTTP _requests_ and show us the HTTP _responses_ received.
 
