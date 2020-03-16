@@ -1,10 +1,14 @@
 ## Initialising the repository as an NPM project ##
 
+```console
 npm init
+```
 
 ## Installing dependencies ##
 
-Express
+```console
+npm install --save express
+```
 
 ## Hello World ##
 
