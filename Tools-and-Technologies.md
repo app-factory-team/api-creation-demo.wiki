@@ -24,6 +24,8 @@ Frameworks like Express also allows us to easily run [_middleware_](http://expre
 
 ## Tools ##
 
+![Do something cool](https://media.giphy.com/media/l0G18BkChcRRctMZ2/giphy.gif)
+
 Now we know what technologies we intend on using, we can select some tooling that will allow us to develop this application.
 
 We need some way of obtaining the Express framework package so we can use it in our application and in future may need to update the version. We need a _package manager_ for this.
