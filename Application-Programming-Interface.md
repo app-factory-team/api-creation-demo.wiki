@@ -1,6 +1,6 @@
 ## So, what is an API? ##
 
-![My big question: what is it?](https://media.giphy.com/media/XAZXdtskTiFVIpGpJV/giphy.gif)
+![What does that mean?](https://media.giphy.com/media/1vZaxLmsefsyIno33v/giphy.gif)
 
 API is an acronym for [**Application Programming Interface**](https://en.wikipedia.org/wiki/Application_programming_interface).
 
